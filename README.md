@@ -21,7 +21,7 @@ I am using this repository as a structured learning journal and a practical refe
 **Primary Course**
 
 - **Course:** [Mastering Data Structures & Algorithms using C and C++](https://www.udemy.com/course/datastructurescncpp/)
-- **Instructor:** [Abdul Bari](https://www.udemy.com/user/abdul-bari-2/)
+- **Instructor:** [Abdul Bari](https://www.udemy.com/user/mohammed-abdul-bari-2/)
 - **Platform:** Udemy
 - **Implementation Language:** Java
 
@@ -189,7 +189,7 @@ This repository is a work in progress. Implementations and topics will be added 
 
 ## Acknowledgements
 
-Special thanks to **[Abdul Bari](https://www.udemy.com/user/abdul-bari-2/)** for his excellent teaching and detailed explanations of Data Structures and Algorithms.
+Special thanks to **[Abdul Bari](https://www.udemy.com/user/mohammed-abdul-bari-2/)** for his excellent teaching and detailed explanations of Data Structures and Algorithms.
 
 This repository is an independent learning project. The course content belongs to its respective creator. The Java implementations and accompanying notes are my own learning work.
 
